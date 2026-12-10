@@ -1,0 +1,158 @@
+{
+  "brand": "ESTARED",
+  "version": "1.0.0",
+  "prepared_at": "2026-12-11",
+  "asset_type": "raster_visual_guidelines",
+  "pages": [
+    {
+      "page": 1,
+      "title": "الشعار الأساسي",
+      "file": "guidelines/01-master-logo.jpg",
+      "source_filename": "ESTARED_01_Master_Logo.jpg",
+      "sha256": "f5c58cf2fa926574a1a7ee99ef279a52efa9b9c471944c06a2e84db293ba0c94",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 376581
+    },
+    {
+      "page": 2,
+      "title": "الخطوط والألوان",
+      "file": "guidelines/02-colors-typography.jpg",
+      "source_filename": "ESTARED_02_Colors_Typography.jpg",
+      "sha256": "4845a4cecdb822e3903d817e1bfc055cba80a934a84753a54dadda38352cb1b9",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 498419
+    },
+    {
+      "page": 3,
+      "title": "استخدام الشعار",
+      "file": "guidelines/03-logo-usage.jpg",
+      "source_filename": "ESTARED_03_Logo_Usage.jpg",
+      "sha256": "167cafd86b42aea85e4e4b07052a731d244e400c2a985a4caec23b064297c84d",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 529634
+    },
+    {
+      "page": 4,
+      "title": "أسلوب الصور",
+      "file": "guidelines/04-image-style.jpg",
+      "source_filename": "ESTARED_04_Image_Style.jpg",
+      "sha256": "dfcee19f27f4d9bab023e422ff2f180a7d2e0cad5f7d9ae0a386bba5280a0914",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 533372
+    },
+    {
+      "page": 5,
+      "title": "الموقع للكمبيوتر",
+      "file": "guidelines/05-desktop-website.jpg",
+      "source_filename": "ESTARED desktop website manual page 05.png",
+      "sha256": "dda71740f4f779f8a0d9579de08b1ade25847f0e41787cd4cb436c120db2e7d3",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 623467
+    },
+    {
+      "page": 6,
+      "title": "الموقع للجوال",
+      "file": "guidelines/06-mobile-website.jpg",
+      "source_filename": "Estared mobile landing page guide.png",
+      "sha256": "4669d2383c6845647facc1445eeab8c0441e9eff490375df5b4b4b150fe6f6e1",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 609052
+    },
+    {
+      "page": 7,
+      "title": "قوالب المنشورات",
+      "file": "guidelines/07-social-templates.jpg",
+      "source_filename": "ESTARED Arabic social post templates.png",
+      "sha256": "8852e0641b77749a4a937c175e3423efe76ca7d0d03d4553bf3e40055fc197df",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 527638
+    },
+    {
+      "page": 8,
+      "title": "المطبوعات والمراسلات",
+      "file": "guidelines/08-stationery.jpg",
+      "source_filename": "ESTARED stationery identity applications.png",
+      "sha256": "66f6eb13ed5a25ceedbdc7609975e0842b1efc0c41145ee910d9fd896a99fac5",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 540655
+    },
+    {
+      "page": 9,
+      "title": "العناصر البصرية والنمط",
+      "file": "guidelines/09-graphic-elements.jpg",
+      "source_filename": "ESTARED Graphic Elements & Pattern Guide.png",
+      "sha256": "a0a44587cc8ed5ae18961ced03a82ce9d1fc2f3132ec132b34ff09b7db04543d",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 531332
+    },
+    {
+      "page": 10,
+      "title": "الأيقونات الموحّدة",
+      "file": "guidelines/10-iconography.jpg",
+      "source_filename": "ESTARED unified Arabic iconography.png",
+      "sha256": "f7bac3c42bd7a8aa4617222298a491e9f043e639440661df888b7e01f8cb72ff",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 518894
+    },
+    {
+      "page": 11,
+      "title": "مكوّنات الواجهة",
+      "file": "guidelines/11-ui-components.jpg",
+      "source_filename": "ESTARED Arabic UI components guide.png",
+      "sha256": "1092a61aefb9d71fa50c0ca512a9fa3ed3ade0c3a99d428c9d662cc86df68fa6",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 559474
+    },
+    {
+      "page": 12,
+      "title": "الرسوم البيانية وعرض البيانات",
+      "file": "guidelines/12-data-visualization.jpg",
+      "source_filename": "ESTARED_12_Data_Visualization.jpg",
+      "sha256": "9dc4c369940d091b943f5bbfd6e37e13575ed914721aa90be5004a4230df410a",
+      "width": 1600,
+      "height": 2320,
+      "bytes": 691106
+    },
+    {
+      "page": 13,
+      "title": "العروض والتقارير",
+      "file": "guidelines/13-presentations-reports.jpg",
+      "source_filename": "ESTARED_13_Presentations_Reports.jpg",
+      "sha256": "1938c1bd8d81933d7508f52bbd35570392777f98b666697aeb8931d9352a6c7e",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 595569
+    },
+    {
+      "page": 14,
+      "title": "الحركة والفيديو",
+      "file": "guidelines/14-motion-video.jpg",
+      "source_filename": "ESTARED_14_Motion_Video.jpg",
+      "sha256": "0d6cddccbfe27395cea00820842f400f5b17d6a6352e659f9abc81245957ee80",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 574812
+    },
+    {
+      "page": 15,
+      "title": "ضوابط التطبيق والتسليم",
+      "file": "guidelines/15-application-handoff.jpg",
+      "source_filename": "ESTARED_15_Application_Handoff.jpg",
+      "sha256": "a48bf478a02ed5c2a668729790edeb6b6ce4e678a71df3c1a8fe92e40f8f22e0",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 669762
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "brand": "ESTARED",
+  "version": "1.0.0",
+  "status": "APPROVED",
+  "approval_source": "Brand-owner instructions in this design session, 2026-12-10",
+  "scope": "ESTARED only; does not supersede NEXGEGL or KFSA standards",
+  "colors": {
+    "primary": "#075542",
+    "accent": "#C5A04B",
+    "background": "#FAFAF7",
+    "text": "#243A34"
+  },
+  "typography": {
+    "family": "Cairo",
+    "direction": "rtl",
+    "weights": {
+      "heading": 700,
+      "subheading": 600,
+      "body": 400
+    }
+  },
+  "endorsement": {
+    "primary_logo": "ESTARED standalone",
+    "placement": "Footer of websites, reports and presentations when needed; not under the primary logo in headers, ads or mobile hero"
+  },
+  "state_colors": "Brand colors do not assign KFSA verdicts or operational status semantics."
+}
