@@ -1,0 +1,86 @@
+{
+  "purpose": "Owner-supplied ESTARED visual references",
+  "image_count": 10,
+  "files": [
+    {
+      "path": "01-office-dashboard-presentation.jpeg",
+      "original_filename": "IMG_4793.jpeg",
+      "title_ar": "عرض لوحة إسترد في المكتب",
+      "use_ar": "العروض المؤسسية والتعريف بالمنصة",
+      "bytes": 252774,
+      "sha256": "7ce2be1f02d4c07d4b5d6b7fd4ad80ee979569ec2467179fdf37509dc8070836"
+    },
+    {
+      "path": "02-collections-completes-sales.jpeg",
+      "original_filename": "IMG_4804.jpeg",
+      "title_ar": "التحصيل يكمل دورة المبيعات",
+      "use_ar": "مرجع استعارة بصرية للمبيعات والفواتير والتحصيل",
+      "bytes": 459675,
+      "sha256": "5ab249f4538a98ecf66496574ad2593b042b7d65fd20ca88aaa97d1220dcf044"
+    },
+    {
+      "path": "03-office-document-review.jpeg",
+      "original_filename": "IMG_4794.jpeg",
+      "title_ar": "مراجعة المستندات في المكتب",
+      "use_ar": "مراجعة الحسابات والمستحقات",
+      "bytes": 232818,
+      "sha256": "552b7f310a441a6d72de075927c6bccae3e0956e99b8e2a604b2d0e63f7844aa"
+    },
+    {
+      "path": "04-receivables-hero.webp",
+      "original_filename": "FF6FC680-C69E-4643-A007-31BC7FBB9A71.webp",
+      "title_ar": "مستحقاتك كاملة أمامك",
+      "use_ar": "مرجع بانر رئيسي ودعوة لطلب عرض توضيحي",
+      "bytes": 75302,
+      "sha256": "4b279889bdebace50b486d148b0aab65c14fd708c57776ca22bbda29bb94efdc"
+    },
+    {
+      "path": "05-cash-flow-planning.jpeg",
+      "original_filename": "IMG_4896.jpeg",
+      "title_ar": "تخطيط التدفقات النقدية",
+      "use_ar": "مراجعة التحصيل المتوقع والالتزامات القادمة",
+      "bytes": 257375,
+      "sha256": "959068c61dd30669698efe4071c9e211340fd791e05b04fed275f55ec0a280a8"
+    },
+    {
+      "path": "06-overdue-invoice-pressure.jpeg",
+      "original_filename": "IMG_4895.jpeg",
+      "title_ar": "ضغط تأخر التحصيل",
+      "use_ar": "إظهار أثر تأخر المستحقات على متابعة الأعمال",
+      "bytes": 212071,
+      "sha256": "f14b01b8c47684acfc1ac51ce67132778f148bc59e99bb0b3881a368a86769dd"
+    },
+    {
+      "path": "07-office-dashboard-presentation-alt.jpeg",
+      "original_filename": "IMG_4894.jpeg",
+      "title_ar": "عرض لوحة إسترد — نسخة إضافية",
+      "use_ar": "زاوية إضافية للمكتبة المؤسسية",
+      "bytes": 253444,
+      "sha256": "d25ee994316d599103bfeeb4a805a98653711b78e194081367ecd214d8437015"
+    },
+    {
+      "path": "08-cash-flow-obligations-ad.jpeg",
+      "original_filename": "IMG_4902.jpeg",
+      "title_ar": "مستحقاتك تتأخر والتزاماتك ما تنتظر",
+      "use_ar": "مرجع إعلان عن إدارة التدفقات النقدية",
+      "bytes": 166003,
+      "sha256": "2d2bbefce0b00b1ca159a73528515572e33ca8d5d5b6494835940304764e6dbd"
+    },
+    {
+      "path": "09-sales-to-cash-ad.jpeg",
+      "original_filename": "IMG_4901.jpeg",
+      "title_ar": "بعت وفوترت وين التحصيل؟",
+      "use_ar": "مرجع إعلان يربط المبيعات بالنقد المحصل",
+      "bytes": 152211,
+      "sha256": "c3640505a36347593cbf0ab370fccbc6523525361b77df6a8b257df1288083c8"
+    },
+    {
+      "path": "10-team-invoice-review.jpeg",
+      "original_filename": "IMG_4897.jpeg",
+      "title_ar": "اجتماع الفريق ومراجعة الفواتير",
+      "use_ar": "مرجع التعاون وشرح المنصة للفريق",
+      "bytes": 223864,
+      "sha256": "c16237fe211f9dbe67dd214bd3ab57af31e54e47cf4ac475e717db0d88f8f59f"
+    }
+  ]
+}
