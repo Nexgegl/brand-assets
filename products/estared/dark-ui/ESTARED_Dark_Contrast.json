@@ -1,0 +1,50 @@
+[
+  {
+    "name": "primary/panel",
+    "foreground": "#eef5ef",
+    "background": "#102923",
+    "ratio": 13.89
+  },
+  {
+    "name": "secondary/panel",
+    "foreground": "#b4cabe",
+    "background": "#102923",
+    "ratio": 8.9
+  },
+  {
+    "name": "muted/panel",
+    "foreground": "#a0b8ab",
+    "background": "#102923",
+    "ratio": 7.29
+  },
+  {
+    "name": "button",
+    "foreground": "#eef5ef",
+    "background": "#0a624a",
+    "ratio": 6.63
+  },
+  {
+    "name": "warning",
+    "foreground": "#f5ca81",
+    "background": "#493c23",
+    "ratio": 6.98
+  },
+  {
+    "name": "error",
+    "foreground": "#ffb4ab",
+    "background": "#422523",
+    "ratio": 8.13
+  },
+  {
+    "name": "success",
+    "foreground": "#b1e4c8",
+    "background": "#1b4532",
+    "ratio": 7.61
+  },
+  {
+    "name": "info",
+    "foreground": "#b9d9ff",
+    "background": "#18344b",
+    "ratio": 8.85
+  }
+]

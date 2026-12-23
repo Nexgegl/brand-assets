@@ -1,0 +1,71 @@
+{
+  "scope": "ESTARED dark UI design handoff",
+  "status": "DESIGN_REVIEW",
+  "files": [
+    {
+      "path": "ESTARED_Dark_Components_01.html",
+      "bytes": 2327770,
+      "sha256": "0df78a6129b4e26b3dad522d232e1077d122565307e7e1b86c4019170568b09b"
+    },
+    {
+      "path": "ESTARED_Dark_Components_01.png",
+      "bytes": 144616,
+      "sha256": "35185a6697526523fb503d652ca4dc83fbc261ebce9bc7cf85601ee1e6d24a8f"
+    },
+    {
+      "path": "ESTARED_Dark_Contrast.json",
+      "bytes": 878,
+      "sha256": "e917b0a1710075867ecc2cc108bbf4ab755888943a556f136fb35a2237e357df"
+    },
+    {
+      "path": "ESTARED_Dark_Credit_01.html",
+      "bytes": 2327727,
+      "sha256": "d718fa236476436ab442f808d38cacaca88bd561d69d5f8a60ade9dd6725d656"
+    },
+    {
+      "path": "ESTARED_Dark_Credit_01.png",
+      "bytes": 124806,
+      "sha256": "20d450e21db4207cd278641f8d989487169d32b04d17e2ed5c00c5e867e8b771"
+    },
+    {
+      "path": "ESTARED_Dark_Dashboard_01.html",
+      "bytes": 2325144,
+      "sha256": "7dac82cd7b1205bf677ffb1c18607ffcb3204eab65255c66dcd7a05e32a188f5"
+    },
+    {
+      "path": "ESTARED_Dark_Dashboard_01.png",
+      "bytes": 149423,
+      "sha256": "31444bda4ad13d16c90d5e4300d52d9cae7a0438302dd3cb5ff24c29e28a7fc4"
+    },
+    {
+      "path": "ESTARED_Dark_Invoices_01.html",
+      "bytes": 2328804,
+      "sha256": "2b05cdc8b8c2a7ce6f3c7f008f31680561c65266a9be74ff8cd30f089e497878"
+    },
+    {
+      "path": "ESTARED_Dark_Invoices_01.png",
+      "bytes": 115705,
+      "sha256": "dae2dff75ed37bba88759ebbe614d94d21fa5add19d73a1c184f4e4b8cf0ad27"
+    },
+    {
+      "path": "ESTARED_Dark_Tokens.css",
+      "bytes": 452,
+      "sha256": "f50c0fc5dad069c01913244e2e42e7393e7177af9264e287e0044c5b021c95f5"
+    },
+    {
+      "path": "ESTARED_Dark_UI_Handoff_v1.zip",
+      "bytes": 6107604,
+      "sha256": "73c7304b7ce6cd06339f57ca0e8db71c469cd9b568395a2e2c9f121bec2ffe76"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2194,
+      "sha256": "65a0c6cd0353013da7855943d8f15f06d0b10118e2ae7b9797fb899421b0582d"
+    },
+    {
+      "path": "README_AR.md",
+      "bytes": 4210,
+      "sha256": "42be3765f0bd5482330bcbf4d0c33c45e2bd5d12981b17ae1ce50aacf3830099"
+    }
+  ]
+}
